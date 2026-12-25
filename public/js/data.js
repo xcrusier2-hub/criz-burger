@@ -11,14 +11,15 @@ window.QUEEN_CONFIG = {
   /* Official WhatsApp number in international format, digits only.
      This is the official number 0976101058 with Ethiopia country code 251.
      Keep the same value in .env (WHATSAPP_NUMBER) for the order server. */
-  whatsappNumber: "251976101058",
+  whatsappNumber:   0955297777
 
   /* Official phone numbers. `label` is shown on the page.
      `tel` is used for the clickable tel: link. */
   phones: [
-    { label: "0976101058", tel: "0976101058" },
-    { label: "0042524343", tel: "0042524343" }
-  ],
+    { label: "095 529 7777", tel: "0955297777" }
+],{ label: "095 529 7777", tel: "0955297777" }
+],
+  
 
   /* Official contact details. */
   email: "xcrusier91@gmail.com",
@@ -46,67 +47,67 @@ window.QUEEN_CATEGORIES = [
 window.QUEEN_MENU = [
   /* ---------- Beef ---------- */
   {
-    id: "cheese-burger",
-    name: "CHEESE BURGER",
+    id: "the-queen-lava-burger",
+    name: "The queen lava burger",
     category: "beef",
-    price: 650,
+    price: 2200,
     image: "assets/images/burger-classic.jpg",
     desc: "Organic Beef, Cheese, Mayo & Mustard.",
     badge: "",
     badgeTone: ""
   },
   {
-    id: "double-cheese-burger",
-    name: "DOUBLE CHEESE BURGER",
+    id: "Majestic-cheese-Burger",
+    name: "Majestic cheese Burger",
     category: "beef",
-    price: 750,
+    price: 820,
     image: "assets/images/burger-smash.jpg",
     desc: "Double Organic Beef, Mustard, Double Cheese, Mayo.",
     badge: "",
     badgeTone: ""
   },
   {
-    id: "double-bbq-beef-burger",
-    name: "DOUBLE BBQ BEEF BURGER",
+    id: "Queen's-spicy-cheese-Burger",
+    name: "Queen's spicy cheese Burger",
     category: "beef",
-    price: 800,
+    price: 790,
     image: "assets/images/burger-bacon.jpg",
     desc: "Double Organic Beef, Mustard, Mayo, Double Cheese.",
     badge: "",
     badgeTone: ""
   },
   {
-    id: "queen-mayo-double-beef-burger",
-    name: "QUEEN MAYO DOUBLE BEEF BURGER",
+    id: "The-fied-onion-delight",
+    name: "The Fied onion delight",
     category: "beef",
-    price: 800,
+    price: 790,
     image: "assets/images/hero.jpg",
     desc: "Double Organic Beef, Mustard & Two Signature Creamy Mayo.",
     badge: "",
     badgeTone: ""
   },
   {
-    id: "queen-style-chili-beef-burger",
-    name: "QUEEN STYLE CHILI BEEF BURGER",
+    id: "Crowend-beef-bacon-Cheese-burger",
+    name: "Crowend beef bacon Cheese burger",
     category: "beef",
-    price: 800,
+    price: 840,
     image: "assets/images/grill.jpg",
     desc: "Double Organic Beef, Cheese, Mustard, Honey Mustard.",
     badge: "Chili",
     badgeTone: "hot"
   },
   {
-    id: "double-queen-special-beef-burger",
-    name: "DOUBLE QUEEN SPECIAL BEEF BURGER",
+    id: "the-queen-smashed-patty-burger",
+    name: "the queen smashed patty burger",
     category: "beef",
-    price: 900,
+    price: 770,
     image: "assets/images/burger-signature.jpg",
     desc: "Double Organic Beef, Double Cheese, Double Mustard, Grilled Onion.",
     badge: "Special",
     badgeTone: ""
   },
 
-  /* ---------- Chicken ---------- */
+  /* ---------- chicken ---------- */
   {
     id: "single-chicken-queen-special",
     name: "SINGLE CHICKEN QUEEN SPECIAL",
