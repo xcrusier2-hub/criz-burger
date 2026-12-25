@@ -1,0 +1,15 @@
+# Never put secrets, local data or build output in the image.
+.env
+.env.*
+data/
+node_modules/
+freebuff-sites-build/
+.git/
+.gitignore
+.cloud-attachments/
+.freebuff/
+ORDERS.md
+Dockerfile
+.dockerignore
+freebuff-site.json
+worker.js

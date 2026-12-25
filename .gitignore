@@ -1,0 +1,16 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Local data (database, promo uploads)
+data/
+
+# Dependencies and build output
+node_modules/
+/freebuff-sites-build/
+*.log
+
+# Local tool folders
+.freebuff/
+.cloud-attachments/

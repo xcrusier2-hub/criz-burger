@@ -1,0 +1,13 @@
+{
+  "name": "criz-burger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRIZ BURGER website with online ordering server (Node.js + SQLite).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server/server.mjs"
+  }
+}

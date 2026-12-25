@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRIZ BURGER — Big Taste. Bigger Experience.</title>
+  <meta name="description" content="CRIZ BURGER — premium flame-grilled burgers, golden fries and bold house sauces. Browse the menu and order on WhatsApp.">
+  <meta name="theme-color" content="#070707">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffc61a'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-size='38' font-weight='900' text-anchor='middle' fill='%23070707'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="CRIZ BURGER home">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10c0-3 3.6-6 8-6s8 3 8 6"/><path d="M3.5 13.5h17"/><path d="M5 16.5h14a2 2 0 0 1-2 2.5H7a2 2 0 0 1-2-2.5Z"/></svg></span>
+      <span class="logo-text">CRIZ<em>BURGER</em></span>
+    </a>
+    <nav class="nav" id="primaryNav" aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="burgers.html">Burgers</a>
+        <a href="offers.html">Special Offers</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn cart-btn" data-cart-open aria-label="Open shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-label="Toggle menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <span class="eyebrow anim" style="--n:0">Premium Burgers · Flame-Grilled Fresh</span>
+      <h1 class="hero-title">
+        <span class="line anim" style="--n:1">CRIZ BURGER</span>
+        <span class="line accent anim" style="--n:2">BIG TASTE.</span>
+        <span class="line anim" style="--n:3">BIGGER EXPERIENCE.</span>
+      </h1>
+      <p class="hero-lead anim" style="--n:4">Bold, flame-grilled burgers stacked with fresh ingredients and house-made sauces. Built for big appetites and bigger nights.</p>
+      <div class="hero-cta anim" style="--n:5">
+        <a href="menu.html" class="btn btn-yellow btn-lg">Explore Our Menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#" class="btn btn-outline btn-lg" data-wa-link target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.2-1.6-.5-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.2.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.7-.1 1.2Z"/></svg> Order on WhatsApp</a>
+      </div>
+      <div class="hero-chips anim" style="--n:6">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 3.5 6 6 6 10a6 6 0 0 1-12 0c0-2 1-3.6 2.5-5 .2 1.4.9 2.4 2 3 .1-3 .5-5.5 1.5-8Z"/></svg> Flame-Grilled Beef</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10c0-3 3.6-6 8-6s8 3 8 6"/><path d="M3.5 13.5h17"/><path d="M5 16.5h14a2 2 0 0 1-2 2.5H7a2 2 0 0 1-2-2.5Z"/><path d="M9 8.5h.01M12 7.5h.01M15 8.5h.01"/></svg> Fresh Daily Buns</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg> Made To Order</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <img src="assets/images/hero.jpg" alt="Flame-grilled CRIZ BURGER double smash burger with melted cheese">
+      </div>
+      <div class="float-card">
+        <img src="assets/images/burger-smash.jpg" alt="Double Cheese Burger">
+        <div><strong>Double Cheese Burger</strong><span>ETB 750</span></div>
+      </div>
+      <div class="float-badge">100%<small>Fresh Beef</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Big Taste</span><i></i><span>Bigger Experience</span><i></i><span>Flame-Grilled</span><i></i><span>Fresh Ingredients</span><i></i><span>Bold Sauces</span><i></i><span>Made To Order</span><i></i><span>Big Taste</span><i></i><span>Bigger Experience</span><i></i><span>Flame-Grilled</span><i></i><span>Fresh Ingredients</span><i></i><span>Bold Sauces</span><i></i><span>Made To Order</span><i></i>
+    </div>
+  </div>
+</div>
+
+<section class="promo-video-section" id="promo-video" aria-labelledby="promoVideoTitle">
+  <div class="container">
+    <div class="promo-video-head reveal">
+      <span class="eyebrow">CRIZ BURGER Promo</span>
+      <h2 class="promo-video-title" id="promoVideoTitle">WELCOME TO <span class="accent">CRIZ BURGER</span></h2>
+      <p class="promo-video-sub">BIG TASTE. BIGGER EXPERIENCE.</p>
+    </div>
+    <div class="promo-video-frame reveal" data-promo-video>
+      <video id="promoVideo" class="promo-video" muted loop playsinline preload="metadata" poster="assets/images/hero.jpg" data-src="assets/videos/criz-burger-promo.mp4" aria-label="CRIZ BURGER promotional video"></video>
+      <button type="button" class="promo-video-bigplay" id="promoVideoBigPlay" aria-label="Play promotional video">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+      </button>
+      <div class="promo-video-bar">
+        <button type="button" class="promo-video-toggle" id="promoVideoToggle" aria-label="Play promotional video" aria-pressed="false">
+          <span data-promo-toggle-icon><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+          <span data-promo-toggle-label>Play</span>
+        </button>
+        <a href="menu.html" class="btn btn-yellow promo-video-cta">Explore Our Menu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Why CRIZ</span>
+        <h2 class="section-title">Built Different. <span class="accent">Tasted Better.</span></h2>
+      </div>
+      <p class="section-lead">Every burger is grilled to order, stacked with care and served hot. No shortcuts, no small portions.</p>
+    </div>
+    <div class="features-grid">
+      <article class="feature reveal" style="--d:0ms">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 3.5 6 6 6 10a6 6 0 0 1-12 0c0-2 1-3.6 2.5-5 .2 1.4.9 2.4 2 3 .1-3 .5-5.5 1.5-8Z"/></svg></div>
+        <h3>Flame-Grilled Flavour</h3>
+        <p>Our patties hit a hot flame grill for a smoky crust and a juicy centre, every single time.</p>
+      </article>
+      <article class="feature reveal" style="--d:90ms">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10c0-3 3.6-6 8-6s8 3 8 6"/><path d="M3.5 13.5h17"/><path d="M5 16.5h14a2 2 0 0 1-2 2.5H7a2 2 0 0 1-2-2.5Z"/><path d="M9 8.5h.01M12 7.5h.01M15 8.5h.01"/></svg></div>
+        <h3>Fresh Buns Daily</h3>
+        <p>Soft, toasted buns hold every layer together and taste fresh from the first bite.</p>
+      </article>
+      <article class="feature reveal" style="--d:180ms">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 6 7 6 10.5A6 6 0 0 1 6 13.5C6 10 9 7 12 3Z"/></svg></div>
+        <h3>Bold House Sauces</h3>
+        <p>From smoky BBQ to fiery chipotle, our sauces are made in-house for serious flavour.</p>
+      </article>
+      <article class="feature reveal" style="--d:270ms">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></div>
+        <h3>Fast And Hot</h3>
+        <p>Your order is built fresh and packed hot, ready to eat in or take away.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Signature Burgers</span>
+        <h2 class="section-title">The Ones Everyone <span class="accent">Comes Back For</span></h2>
+        <p class="section-lead">From smoky classics to fiery favourites, pick a burger and add it to your cart in one tap.</p>
+      </div>
+      <a href="burgers.html" class="text-link">View All Burgers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="cards-grid" data-menu-grid="ids" data-ids="double-criz-special-beef-burger,triple-chicken-criz-special,double-cheese-burger,criz-style-chicken-chili-burger"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="promo reveal">
+      <div class="promo-content">
+        <span class="eyebrow">Combo Box</span>
+        <h2 class="promo-title">The <span class="accent">Chicken Criz Box</span></h2>
+        <p>One Single Chicken Criz Special, one Chicken Fried Burger and one Mayonnaise. Priced at the exact total of its menu items.</p>
+        <div class="promo-price"><span class="now">ETB 2,200</span></div>
+        <div class="promo-actions">
+          <button type="button" class="btn btn-yellow" data-add="offer-chicken-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg> Add to Cart</button>
+          <a href="offers.html" class="btn btn-outline">See All Offers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="promo-media">
+        <span class="badge">3 Items</span>
+        <img src="assets/images/burger-chicken.jpg" alt="Chicken Criz Box" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">How It Works</span>
+        <h2 class="section-title">Big Taste In <span class="accent">Three Steps</span></h2>
+      </div>
+    </div>
+    <div class="steps">
+      <article class="step reveal" style="--d:0ms">
+        <span class="step-num">01</span>
+        <h3>Pick Your Burger</h3>
+        <p>Browse the menu and choose from burgers, chicken, fish, pizza and extras.</p>
+      </article>
+      <article class="step reveal" style="--d:100ms">
+        <span class="step-num">02</span>
+        <h3>Fill Your Cart</h3>
+        <p>Add your favourites. Change quantities or remove items until your order is just right.</p>
+      </article>
+      <article class="step reveal" style="--d:200ms">
+        <span class="step-num">03</span>
+        <h3>Send On WhatsApp</h3>
+        <p>Tap the WhatsApp button. Your full order summary is ready to send in one message.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="split-media reveal">
+      <img src="assets/images/restaurant.jpg" alt="Inside the CRIZ BURGER restaurant" loading="lazy">
+    </div>
+    <div class="split-content reveal">
+      <span class="eyebrow">About CRIZ</span>
+      <h2 class="section-title">A Burger Joint With <span class="accent">Bigger Standards</span></h2>
+      <p>CRIZ BURGER started with one simple idea: a burger should be an event, not a quick bite. That idea shapes everything we do, from the first grill mark to the final sauce drizzle.</p>
+      <ul class="split-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fresh ingredients, prepared every day</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Beef smashed and grilled to order</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sauces made in-house for bold flavour</span></li>
+      </ul>
+      <a href="about.html" class="btn btn-outline">Our Story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>Hungry? Let's Make It Big.</h2>
+        <p>Order your favourites on WhatsApp or visit us in person. Big taste is waiting.</p>
+      </div>
+      <div class="cta-actions">
+        <button type="button" class="btn btn-dark btn-lg" data-cart-open>Open Cart <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg></button>
+        <a href="contact.html" class="btn btn-outline btn-lg">Contact Us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="CRIZ BURGER home">
+          <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10c0-3 3.6-6 8-6s8 3 8 6"/><path d="M3.5 13.5h17"/><path d="M5 16.5h14a2 2 0 0 1-2 2.5H7a2 2 0 0 1-2-2.5Z"/></svg></span>
+          <span class="logo-text">CRIZ<em>BURGER</em></span>
+        </a>
+        <p>Big taste. Bigger experience. Hand-crafted burgers, flame-grilled to order and served with bold flavour.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H6v4h3v7h4v-7h3l1-4h-4V9c0-.6.4-1 1-1Z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 3c.4 2.3 1.8 3.7 4 4v3c-1.6 0-3-.5-4-1.3V15a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3V3h3Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-title">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="burgers.html">Burgers</a></li>
+          <li><a href="offers.html">Special Offers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#" data-cart-open>View Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-title">Get In Touch</h4>
+        <ul class="footer-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-config="address">1st Floor of the building where Fresh Corner is located, Signal Area, Addis Ababa, Ethiopia.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><div><a href="tel:0976101058">0976101058</a><br><a href="tel:0042524343">0042524343</a></div></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:xcrusier91@gmail.com" data-config="email">xcrusier91@gmail.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-config="hours">Open daily · 11:00 – 23:00</span></li>
+        </ul>
+        <a href="#" class="btn btn-yellow btn-sm footer-wa" data-wa-link target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.2-1.6-.5-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.2.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.1.5.2.6.3.1.2.1.7-.1 1.2Z"/></svg> WhatsApp Order</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> CRIZ BURGER. All rights reserved.</span>
+      <span>Official contact details · Menu prices in Ethiopian Birr (ETB).</span>
+    </div>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
