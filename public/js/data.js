@@ -11,19 +11,18 @@ window.QUEEN_CONFIG = {
   /* Official WhatsApp number in international format, digits only.
      This is the official number 0976101058 with Ethiopia country code 251.
      Keep the same value in .env (WHATSAPP_NUMBER) for the order server. */
-  whatsappNumber:   0955297777
+  whatsappNumber:   "251955297777",
 
   /* Official phone numbers. `label` is shown on the page.
      `tel` is used for the clickable tel: link. */
   phones: [
     { label: "095 529 7777", tel: "0955297777" }
-],{ label: "095 529 7777", tel: "0955297777" }
 ],
   
 
   /* Official contact details. */
   email: "xcrusier91@gmail.com",
-  address: "1st Floor of the building where Fresh Corner is located, Signal Area, Addis Ababa, Ethiopia.",
+  address: "Mekanisa Abo Branch",
   hours: "Open daily · 11:00 – 23:00",
 
   /* Currency used for all menu items, cart totals and WhatsApp orders. */
