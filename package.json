@@ -1,8 +1,8 @@
 {
-  "name": "criz-burger",
+  "name": "queen-burger",
   "version": "1.0.0",
   "private": true,
-  "description": "CRIZ BURGER website with online ordering server (Node.js + SQLite).",
+  "description": "QUEEN BURGER website with online ordering server (Node.js + SQLite).",
   "type": "module",
   "engines": {
     "node": ">=22.5.0"

@@ -1,5 +1,5 @@
 /* =========================================================
-   CRIZ BURGER — ORDER SERVER
+   QUEEN BURGER — ORDER SERVER
    Plain Node.js + SQLite (node:sqlite, no npm packages).
 
    Start:   node server/server.mjs    (or: npm start)
@@ -52,7 +52,7 @@ const HOST = process.env.HOST || "127.0.0.1";
 const PORT = Number(process.env.PORT) || 4173;
 const ADMIN_PASSWORD = String(process.env.ADMIN_PASSWORD || "");
 const SESSION_TTL_MS = 12 * 60 * 60 * 1000;
-const COOKIE_NAME = "criz_admin";
+const COOKIE_NAME = "queen_admin";
 /* Set TRUST_PROXY=1 only when a trusted reverse proxy (hosting platform) sits in front.
    Then HTTPS detection and the client IP come from X-Forwarded-Proto / X-Forwarded-For. */
 const TRUST_PROXY = process.env.TRUST_PROXY === "1";
@@ -70,9 +70,9 @@ function loadCatalog() {
   const sandbox = { window: {} };
   vm.runInNewContext(fs.readFileSync(file, "utf8"), sandbox, { filename: "js/data.js", timeout: 1000 });
   const win = sandbox.window || {};
-  const config = win.CRIZ_CONFIG || {};
+  const config = win.QUEEN_CONFIG || {};
   const items = new Map();
-  for (const item of [...(win.CRIZ_MENU || []), ...(win.CRIZ_OFFERS || [])]) {
+  for (const item of [...(win.QUEEN_MENU || []), ...(win.QUEEN_OFFERS || [])]) {
     if (!item || typeof item.id !== "string" || !Number.isFinite(Number(item.price))) continue;
     items.set(item.id, {
       id: item.id,
@@ -84,7 +84,7 @@ function loadCatalog() {
   return {
     items,
     currency: String(config.currency || "ETB"),
-    brand: String(config.brand || "CRIZ BURGER"),
+    brand: String(config.brand || "QUEEN BURGER"),
     whatsappNumber
   };
 }
@@ -137,7 +137,7 @@ db.exec(`
 /* ---------- Promotional video ---------- */
 const PROMO_DIR = path.join(DATA_DIR, "promo");
 fs.mkdirSync(PROMO_DIR, { recursive: true });
-const DEFAULT_PROMO_URL = "/assets/videos/criz-burger-promo.mp4";
+const DEFAULT_PROMO_URL = "/assets/videos/queen-burger-promo.mp4";
 const PROMO_MAX_BYTES = 80 * 1024 * 1024;
 
 function getSetting(key) {
@@ -379,7 +379,7 @@ function newOrderId() {
   const bytes = crypto.randomBytes(6);
   let code = "";
   for (let i = 0; i < 6; i++) code += ID_ALPHABET[bytes[i] % ID_ALPHABET.length];
-  return `CRZ-${yy}${mm}${dd}-${code}`;
+  return `QUE-${yy}${mm}${dd}-${code}`;
 }
 
 function orderExists(id) {
@@ -464,7 +464,7 @@ function getOrder(id) {
 function buildWhatsappMessage(order) {
   const cur = order.currency;
   const lines = [
-    `*${order.brand || "CRIZ BURGER"} — New Order*`,
+    `*${order.brand || "QUEEN BURGER"} — New Order*`,
     `Order ID: ${order.id}`,
     `Status: ${STATUS_LABELS[order.status] || order.status}`,
     "",
@@ -816,7 +816,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`CRIZ BURGER server running at http://${HOST}:${PORT}`);
+  console.log(`QUEEN BURGER server running at http://${HOST}:${PORT}`);
   console.log(`Database: ${DB_PATH}`);
   console.log(`Admin dashboard: http://${HOST}:${PORT}/admin.html (password ${ADMIN_PASSWORD.length >= 8 ? "configured" : "NOT configured — set ADMIN_PASSWORD in .env"})`);
   const catalog = loadCatalog();

@@ -1,4 +1,4 @@
-# CRIZ BURGER — Online Ordering Setup
+# QUEEN BURGER — Online Ordering Setup
 
 The website now has a small Node.js order server. It stores orders in a SQLite
 database, serves the website files, and sends the full order to WhatsApp.
@@ -39,14 +39,14 @@ The same WhatsApp number is also in `js/data.js` (`whatsappNumber`) for the
 2. Customer enters name, phone, delivery address and optional notes.
 3. Customer reviews the order and presses **Confirm & Continue to WhatsApp**.
 4. The server checks the order, recalculates prices from `js/data.js`, saves the
-   order with a unique ID (`CRZ-YYMMDD-XXXXXX`), and returns a WhatsApp link.
+   order with a unique ID (`QUE-YYMMDD-XXXXXX`), and returns a WhatsApp link.
 5. WhatsApp opens with the complete order message. The restaurant receives the
    order only after the customer presses send in WhatsApp.
 
 ## Homepage promo video
 
-- The homepage has a "WELCOME TO CRIZ BURGER" video section with Play and Pause controls and an **Explore Our Menu** button.
-- The bundled video is `assets/videos/criz-burger-promo.mp4`. The video has no sound on the site. It does not autoplay, loads only when the section is near the screen, and uses `preload="metadata"`.
+- The homepage has a "WELCOME TO QUEEN BURGER" video section with Play and Pause controls and an **Explore Our Menu** button.
+- The bundled video is `assets/videos/queen-burger-promo.mp4`. The video has no sound on the site. It does not autoplay, loads only when the section is near the screen, and uses `preload="metadata"`.
 - The admin dashboard can replace the video. An uploaded video (MP4 or WebM, up to 80 MB) is stored in `data/promo/` and played from `/media/promo/...`.
 - `GET /api/promo` returns the current video address. `POST /api/admin/promo` (admin login needed) accepts the new video file.
 

@@ -1,14 +1,14 @@
 /* =========================================================
-   CRIZ BURGER — CHECKOUT
+   QUEEN BURGER — CHECKOUT
    Validates the delivery form, saves the order on the
    server, and opens WhatsApp with the complete order.
    ========================================================= */
 (function () {
   "use strict";
 
-  var DETAILS_KEY = "criz-checkout-details-v1";
+  var DETAILS_KEY = "queen-checkout-details-v1";
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
-  var CFG = window.CRIZ_CONFIG || {};
+  var CFG = window.QUEEN_CONFIG || {};
   var currency = CFG.currency || "ETB";
 
   var FIELDS = {
@@ -22,7 +22,7 @@
   var busy = false;
 
   function money(n) {
-    if (window.CRIZ_CART && window.CRIZ_CART.money) return window.CRIZ_CART.money(n);
+    if (window.QUEEN_CART && window.QUEEN_CART.money) return window.QUEEN_CART.money(n);
     return currency + " " + (Number(n) || 0).toLocaleString("en-US");
   }
   function escapeHTML(s) {
@@ -34,7 +34,7 @@
     return String(v == null ? "" : v).replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim();
   }
   function getCart() {
-    return (window.CRIZ_CART && window.CRIZ_CART.get) ? window.CRIZ_CART.get() : { lines: [], count: 0, total: 0 };
+    return (window.QUEEN_CART && window.QUEEN_CART.get) ? window.QUEEN_CART.get() : { lines: [], count: 0, total: 0 };
   }
   function showError(sel, msg) {
     var el = $(sel);
@@ -333,7 +333,7 @@
     if (waBtn) waBtn.href = waUrl;
 
     setStep("success");
-    if (window.CRIZ_CART && window.CRIZ_CART.clear) window.CRIZ_CART.clear(true);
+    if (window.QUEEN_CART && window.QUEEN_CART.clear) window.QUEEN_CART.clear(true);
     scrollTop();
 
     if (waWin && !waWin.closed) {
@@ -362,17 +362,17 @@
       var t = e.target;
       var q = t.closest("[data-co-qty]");
       if (q) {
-        if (window.CRIZ_CART) window.CRIZ_CART.changeQty(q.getAttribute("data-id"), parseInt(q.getAttribute("data-co-qty"), 10));
+        if (window.QUEEN_CART) window.QUEEN_CART.changeQty(q.getAttribute("data-id"), parseInt(q.getAttribute("data-co-qty"), 10));
         return;
       }
       var rm = t.closest("[data-co-remove]");
       if (rm) {
-        if (window.CRIZ_CART) window.CRIZ_CART.remove(rm.getAttribute("data-id"));
+        if (window.QUEEN_CART) window.QUEEN_CART.remove(rm.getAttribute("data-id"));
         return;
       }
     });
 
-    window.addEventListener("criz:cart-change", function () {
+    window.addEventListener("queen:cart-change", function () {
       if (step === "form") renderSummary();
     });
 

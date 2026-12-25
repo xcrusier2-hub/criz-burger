@@ -1,17 +1,17 @@
 /* =========================================================
-   CRIZ BURGER — SHARED INTERACTIONS
+   QUEEN BURGER — SHARED INTERACTIONS
    Cart, menu rendering, navigation, gallery lightbox,
    contact form and the cart API used by the checkout page.
    ========================================================= */
 (function () {
   "use strict";
 
-  var CFG = window.CRIZ_CONFIG || {};
-  var MENU = window.CRIZ_MENU || [];
-  var OFFERS = window.CRIZ_OFFERS || [];
-  var CATEGORIES = window.CRIZ_CATEGORIES || [];
+  var CFG = window.QUEEN_CONFIG || {};
+  var MENU = window.QUEEN_MENU || [];
+  var OFFERS = window.QUEEN_OFFERS || [];
+  var CATEGORIES = window.QUEEN_CATEGORIES || [];
   var ALL_ITEMS = MENU.concat(OFFERS);
-  var CART_KEY = "criz-burger-cart-v1";
+  var CART_KEY = "queen-burger-cart-v1";
 
   var ICONS = {
     cart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>',
@@ -143,7 +143,7 @@
   function renderCart() {
     var d = cartDetails();
     try {
-      window.dispatchEvent(new CustomEvent("criz:cart-change", { detail: d }));
+      window.dispatchEvent(new CustomEvent("queen:cart-change", { detail: d }));
     } catch (e) { /* CustomEvent not available */ }
     $$("[data-cart-count]").forEach(function (el) {
       el.textContent = d.count;
@@ -386,7 +386,7 @@
 
     $$("[data-wa-link]").forEach(function (a) {
       if (waNumber().length >= 8) {
-        a.href = waLink("Hello " + (CFG.brand || "CRIZ BURGER") + "! I would like to place an order.");
+        a.href = waLink("Hello " + (CFG.brand || "QUEEN BURGER") + "! I would like to place an order.");
       }
     });
   }
@@ -425,7 +425,7 @@
       var subject = String(data.get("subject") || "General question");
       var message = String(data.get("message") || "").trim();
 
-      var text = "*" + (CFG.brand || "CRIZ BURGER") + " — Website Message*\n\n" +
+      var text = "*" + (CFG.brand || "QUEEN BURGER") + " — Website Message*\n\n" +
         "Name: " + name + "\n" +
         "Phone: " + (phone || "—") + "\n" +
         "Subject: " + subject + "\n" +
@@ -611,7 +611,7 @@
   }
 
   /* ---------- Public cart API (used by checkout.js) ---------- */
-  window.CRIZ_CART = {
+  window.QUEEN_CART = {
     get: function () { return cartDetails(); },
     changeQty: function (id, delta) { changeQty(id, delta); },
     remove: function (id) { removeFromCart(id); },

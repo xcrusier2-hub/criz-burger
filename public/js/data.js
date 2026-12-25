@@ -1,11 +1,11 @@
 /* =========================================================
-   CRIZ BURGER — SITE DATA
+   QUEEN BURGER — SITE DATA
    Edit this file to change contact details, prices and items.
    All menu prices are in Ethiopian Birr (ETB).
    ========================================================= */
 
-window.CRIZ_CONFIG = {
-  brand: "CRIZ BURGER",
+window.QUEEN_CONFIG = {
+  brand: "QUEEN BURGER",
   tagline: "Big Taste. Bigger Experience.",
 
   /* Official WhatsApp number in international format, digits only.
@@ -30,7 +30,7 @@ window.CRIZ_CONFIG = {
 };
 
 /* Categories used by the menu filter */
-window.CRIZ_CATEGORIES = [
+window.QUEEN_CATEGORIES = [
   { id: "all", label: "All" },
   { id: "beef", label: "Beef" },
   { id: "chicken", label: "Chicken" },
@@ -40,10 +40,10 @@ window.CRIZ_CATEGORIES = [
 ];
 
 /* =========================================================
-   CRIZ BURGER MENU — 19 products with their ETB prices.
-   Product names and prices come from the CRIZ BURGER menu.
+   QUEEN BURGER MENU — 19 products with their ETB prices.
+   Product names and prices come from the QUEEN BURGER menu.
    ========================================================= */
-window.CRIZ_MENU = [
+window.QUEEN_MENU = [
   /* ---------- Beef ---------- */
   {
     id: "cheese-burger",
@@ -76,8 +76,8 @@ window.CRIZ_MENU = [
     badgeTone: ""
   },
   {
-    id: "criz-mayo-double-beef-burger",
-    name: "CRIZ MAYO DOUBLE BEEF BURGER",
+    id: "queen-mayo-double-beef-burger",
+    name: "QUEEN MAYO DOUBLE BEEF BURGER",
     category: "beef",
     price: 800,
     image: "assets/images/hero.jpg",
@@ -86,8 +86,8 @@ window.CRIZ_MENU = [
     badgeTone: ""
   },
   {
-    id: "criz-style-chili-beef-burger",
-    name: "CRIZ STYLE CHILI BEEF BURGER",
+    id: "queen-style-chili-beef-burger",
+    name: "QUEEN STYLE CHILI BEEF BURGER",
     category: "beef",
     price: 800,
     image: "assets/images/grill.jpg",
@@ -96,8 +96,8 @@ window.CRIZ_MENU = [
     badgeTone: "hot"
   },
   {
-    id: "double-criz-special-beef-burger",
-    name: "DOUBLE CRIZ SPECIAL BEEF BURGER",
+    id: "double-queen-special-beef-burger",
+    name: "DOUBLE QUEEN SPECIAL BEEF BURGER",
     category: "beef",
     price: 900,
     image: "assets/images/burger-signature.jpg",
@@ -108,8 +108,8 @@ window.CRIZ_MENU = [
 
   /* ---------- Chicken ---------- */
   {
-    id: "single-chicken-criz-special",
-    name: "SINGLE CHICKEN CRIZ SPECIAL",
+    id: "single-chicken-queen-special",
+    name: "SINGLE CHICKEN QUEEN SPECIAL",
     category: "chicken",
     price: 1100,
     image: "assets/images/burger-chicken.jpg",
@@ -118,8 +118,8 @@ window.CRIZ_MENU = [
     badgeTone: ""
   },
   {
-    id: "double-chicken-criz-special",
-    name: "DOUBLE CHICKEN CRIZ SPECIAL",
+    id: "double-chicken-queen-special",
+    name: "DOUBLE CHICKEN QUEEN SPECIAL",
     category: "chicken",
     price: 1300,
     image: "assets/images/combo.jpg",
@@ -128,8 +128,8 @@ window.CRIZ_MENU = [
     badgeTone: ""
   },
   {
-    id: "triple-chicken-criz-special",
-    name: "TRIPLE CHICKEN CRIZ SPECIAL",
+    id: "triple-chicken-queen-special",
+    name: "TRIPLE CHICKEN QUEEN SPECIAL",
     category: "chicken",
     price: 1500,
     image: "assets/images/flatlay.jpg",
@@ -148,8 +148,8 @@ window.CRIZ_MENU = [
     badgeTone: ""
   },
   {
-    id: "criz-style-chicken-chili-burger",
-    name: "CRIZ STYLE CHICKEN CHILI BURGER",
+    id: "queen-style-chicken-chili-burger",
+    name: "QUEEN STYLE CHICKEN CHILI BURGER",
     category: "chicken",
     price: 1200,
     image: "assets/images/burger-spicy.jpg",
@@ -170,8 +170,8 @@ window.CRIZ_MENU = [
 
   /* ---------- Fish ---------- */
   {
-    id: "double-fish-criz-special",
-    name: "DOUBLE FISH CRIZ SPECIAL",
+    id: "double-fish-queen-special",
+    name: "DOUBLE FISH QUEEN SPECIAL",
     category: "fish",
     price: 800,
     image: "assets/images/fish-burger.jpg",
@@ -180,8 +180,8 @@ window.CRIZ_MENU = [
     badgeTone: ""
   },
   {
-    id: "criz-style-fish-chili-burger",
-    name: "CRIZ STYLE FISH CHILI BURGER",
+    id: "queen-style-fish-chili-burger",
+    name: "QUEEN STYLE FISH CHILI BURGER",
     category: "fish",
     price: 800,
     image: "assets/images/fish-burger.jpg",
@@ -249,16 +249,16 @@ window.CRIZ_MENU = [
    COMBO BOXES
    Each box price is the exact sum of its menu items.
    ========================================================= */
-window.CRIZ_OFFERS = [
+window.QUEEN_OFFERS = [
   {
     id: "offer-chicken-box",
-    name: "CHICKEN CRIZ BOX",
+    name: "CHICKEN QUEEN BOX",
     tag: "Combo Box",
     price: 2200,
     image: "assets/images/burger-chicken.jpg",
     desc: "A chicken box for one big appetite. The box price is the exact total of its menu items.",
     includes: [
-      "1 × SINGLE CHICKEN CRIZ SPECIAL (ETB 1,100)",
+      "1 × SINGLE CHICKEN QUEEN SPECIAL (ETB 1,100)",
       "1 × CHICKEN FRIED BURGER (ETB 1,000)",
       "1 × Mayonnaise (ETB 100)"
     ],
@@ -285,9 +285,9 @@ window.CRIZ_OFFERS = [
     tag: "Combo Box",
     price: 2400,
     image: "assets/images/grill.jpg",
-    desc: "The Triple Chicken Criz Special with Fish Fries and Mayonnaise. The box price is the exact total of its menu items.",
+    desc: "The Triple Chicken Queen Special with Fish Fries and Mayonnaise. The box price is the exact total of its menu items.",
     includes: [
-      "1 × TRIPLE CHICKEN CRIZ SPECIAL (ETB 1,500)",
+      "1 × TRIPLE CHICKEN QUEEN SPECIAL (ETB 1,500)",
       "1 × FISH FRIES (ETB 800)",
       "1 × Mayonnaise (ETB 100)"
     ],

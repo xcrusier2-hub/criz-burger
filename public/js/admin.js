@@ -1,5 +1,5 @@
 /* =========================================================
-   CRIZ BURGER — ADMIN ORDERS DASHBOARD
+   QUEEN BURGER — ADMIN ORDERS DASHBOARD
    Login, list incoming orders, change order status.
    ========================================================= */
 (function () {
@@ -7,7 +7,7 @@
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
-  var CFG = window.CRIZ_CONFIG || {};
+  var CFG = window.QUEEN_CONFIG || {};
   var REFRESH_MS = 15000;
   var DEFAULT_STATUSES = [
     { id: "pending", label: "Pending" },
@@ -261,7 +261,7 @@
     clearPromoSelection();
     var name = $("#promoFileName");
     if (name) {
-      name.textContent = p && p.fileName ? p.fileName : "criz-burger-promo.mp4";
+      name.textContent = p && p.fileName ? p.fileName : "queen-burger-promo.mp4";
       name.setAttribute("title", p && p.url ? p.url : "");
     }
     var meta = $("#promoFileMeta");
@@ -418,7 +418,7 @@
     var num = String(CFG.whatsappNumber || "").replace(/\D/g, "");
     $$("[data-wa-link]").forEach(function (a) {
       if (num.length >= 8) {
-        a.href = "https://wa.me/" + num + "?text=" + encodeURIComponent("Hello " + (CFG.brand || "CRIZ BURGER") + "! I would like to place an order.");
+        a.href = "https://wa.me/" + num + "?text=" + encodeURIComponent("Hello " + (CFG.brand || "QUEEN BURGER") + "! I would like to place an order.");
       }
     });
   }

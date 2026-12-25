@@ -1,5 +1,5 @@
 /* =========================================================
-   CRIZ BURGER — PREMIUM STYLESHEET
+   QUEEN BURGER — PREMIUM STYLESHEET
    Black · Yellow · White
    ========================================================= */
 
@@ -855,7 +855,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
   pointer-events: none;
 }
 .page-hero::after {
-  content: "CRIZ";
+  content: "QUEEN";
   position: absolute;
   right: -18px;
   bottom: -70px;

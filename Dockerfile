@@ -1,7 +1,7 @@
-# CRIZ BURGER production image: Node.js order server + website + SQLite on a persistent disk.
-# Build:  docker build -t criz-burger .
-# Run:    docker run -d -p 4173:4173 -v criz-data:/data \
-#           -e ADMIN_PASSWORD='<strong password>' -e WHATSAPP_NUMBER=251976101058 criz-burger
+# QUEEN BURGER production image: Node.js order server + website + SQLite on a persistent disk.
+# Build:  docker build -t queen-burger .
+# Run:    docker run -d -p 4173:4173 -v queen-data:/data \
+#           -e ADMIN_PASSWORD='<strong password>' -e WHATSAPP_NUMBER=251976101058 queen-burger
 # On a platform, set the same environment variables and mount a persistent disk at /data.
 
 FROM node:24-alpine
